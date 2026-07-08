@@ -1,0 +1,9 @@
+{
+  "policyVersion": 1,
+  "minimumVersion": "1.0",
+  "recommendedVersion": "1.0",
+  "mode": "automatic",
+  "noticeDate": "2026-07-01T00:00:00Z",
+  "enforceDate": "2026-07-15T00:00:00Z",
+  "reason": "generic"
+}
